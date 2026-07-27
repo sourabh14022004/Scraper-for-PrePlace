@@ -1,0 +1,1501 @@
+{
+  "Faang & Cp-Heavy Startups": [
+    {
+      "topic": "Dynamic Programming",
+      "count": 130,
+      "frequency_pct": 26.0
+    },
+    {
+      "topic": "Greedy Algorithms",
+      "count": 84,
+      "frequency_pct": 16.8
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 48,
+      "frequency_pct": 9.6
+    },
+    {
+      "topic": "Arrays & Strings",
+      "count": 40,
+      "frequency_pct": 8.0
+    },
+    {
+      "topic": "Binary Search",
+      "count": 35,
+      "frequency_pct": 7.0
+    },
+    {
+      "topic": "Searching & Sorting",
+      "count": 34,
+      "frequency_pct": 6.8
+    },
+    {
+      "topic": "Constructive Algorithms",
+      "count": 13,
+      "frequency_pct": 2.6
+    },
+    {
+      "topic": "Math",
+      "count": 8,
+      "frequency_pct": 1.6
+    },
+    {
+      "topic": "Hash Tables & Maps",
+      "count": 5,
+      "frequency_pct": 1.0
+    },
+    {
+      "topic": "Implementation, Math",
+      "count": 5,
+      "frequency_pct": 1.0
+    }
+  ],
+  "Adobe": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 235,
+      "frequency_pct": 97.9
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 5,
+      "frequency_pct": 2.1
+    }
+  ],
+  "Amazon": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 532,
+      "frequency_pct": 98.9
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 6,
+      "frequency_pct": 1.1
+    }
+  ],
+  "Google": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 209,
+      "frequency_pct": 95.4
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 10,
+      "frequency_pct": 4.6
+    }
+  ],
+  "Flipkart": [
+    {
+      "topic": "System Design (HLD)",
+      "count": 4,
+      "frequency_pct": 57.1
+    },
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 42.9
+    }
+  ],
+  "Goldman Sachs": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 6,
+      "frequency_pct": 75.0
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 2,
+      "frequency_pct": 25.0
+    }
+  ],
+  "Microsoft": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 30,
+      "frequency_pct": 81.1
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 7,
+      "frequency_pct": 18.9
+    }
+  ],
+  "Oracle": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 57.1
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 3,
+      "frequency_pct": 42.9
+    }
+  ],
+  "Paytm": [
+    {
+      "topic": "System Design (HLD)",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Samsung": [
+    {
+      "topic": "System Design (HLD)",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Uber": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 9,
+      "frequency_pct": 81.8
+    },
+    {
+      "topic": "System Design (HLD)",
+      "count": 2,
+      "frequency_pct": 18.2
+    }
+  ],
+  "Accolite Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Aetion Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Affinity Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Affirm 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Affirm 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Airbnb 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 17,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Airbnb 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 10,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Airbnb Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 10,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Airtel Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Akamai Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Akuna-Capital 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 6,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Akuna-Capital 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Akuna-Capital Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 7,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Alibaba 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 5,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Alibaba Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "American-Express Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Apple": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 28,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Atlassian": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Audible 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Audible Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Baidu Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bloomberg 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 19,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bloomberg 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 8,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bloomberg Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bloomreach Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Booking Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Box 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bytedancetoutiao Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bytedance 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Bytedance 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "C3-Iot Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "C3Ai Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Capital-One Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Cisco 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Cisco 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Citadel 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Citadel Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Citrix 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Citrix Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Cloudera Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Clutter Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Codenation Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Cohesity 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Coupang 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Coursera 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Coursera Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Cruise-Automation Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Databricks 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Databricks 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Dataminr Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "De-Shaw Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Deliveryhero Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Didi 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Doordash 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Drawbridge Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Dropbox 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Dropbox 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Dropbox Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Ebay 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Ebay Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Epic-Systems 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Expedia Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 5,
+      "frequency_pct": 100.0
+    }
+  ],
+  "F5-Networks Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Meta / Facebook": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 82,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Fidessa Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Forusall Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Garena Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Gilt-Groupe Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Godaddy 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Grab 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Grab Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Gsn-Games Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Helix Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Honey Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Hotstar Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Hrt Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Hulu Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "IBM": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Iit-Bombay Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Indeed 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Indeed Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Infosys": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Inmobi Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Ixl 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Jane-Street Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Kakao Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Linkedin 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Linkedin 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Linkedin Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 6,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Liveramp Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Machine-Zone Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Mathworks 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Mathworks Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Medianet Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Microstrategy Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Morgan-Stanley Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "National-Instruments Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Netease Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Netsuite Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Nutanix 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Palantir Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Paypal 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Pinterest Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Pocket-Gems Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Point72 Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 5,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Ponyai 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Poshmark Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Qualcomm Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Quip Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Quora 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Quora 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Quora Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Riot-Games Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Robinhood Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Roblox Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Salesforce": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Samsung Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Sapient Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Sap 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Sap Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Snapchat Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Square 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Square Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Sumologic 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Tencent Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Tesla 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Traveloka Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Triplebyte 2Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Turvo Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Twilio Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Twitch Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Twitter Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 6,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Two-Sigma Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "United-Health-Group Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Valve Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Virtu 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 4,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Visa 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Visa Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Walmart": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Wayfair 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Wayfair Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Wish Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 2,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Works-Applications Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Yahoo Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Yandex Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Yelp 1Year": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Yelp Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 3,
+      "frequency_pct": 100.0
+    }
+  ],
+  "Zscaler Alltime": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 100.0
+    }
+  ],
+  "4. More Than Six Months": [
+    {
+      "topic": "Arrays & Strings",
+      "count": 1128,
+      "frequency_pct": 77.4
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 80,
+      "frequency_pct": 5.5
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 55,
+      "frequency_pct": 3.8
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 41,
+      "frequency_pct": 2.8
+    },
+    {
+      "topic": "Dsa/Coding",
+      "count": 30,
+      "frequency_pct": 2.1
+    },
+    {
+      "topic": "Hash Tables & Maps",
+      "count": 25,
+      "frequency_pct": 1.7
+    },
+    {
+      "topic": "Math",
+      "count": 22,
+      "frequency_pct": 1.5
+    },
+    {
+      "topic": "Greedy Algorithms",
+      "count": 9,
+      "frequency_pct": 0.6
+    },
+    {
+      "topic": "Math, Simulation",
+      "count": 9,
+      "frequency_pct": 0.6
+    },
+    {
+      "topic": "Math, Enumeration",
+      "count": 8,
+      "frequency_pct": 0.5
+    }
+  ],
+  "5. All": [
+    {
+      "topic": "Arrays & Strings",
+      "count": 126,
+      "frequency_pct": 82.4
+    },
+    {
+      "topic": "Dsa/Coding",
+      "count": 7,
+      "frequency_pct": 4.6
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 5,
+      "frequency_pct": 3.3
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 3,
+      "frequency_pct": 2.0
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 3,
+      "frequency_pct": 2.0
+    },
+    {
+      "topic": "Greedy Algorithms",
+      "count": 2,
+      "frequency_pct": 1.3
+    },
+    {
+      "topic": "Concurrency",
+      "count": 2,
+      "frequency_pct": 1.3
+    },
+    {
+      "topic": "Math",
+      "count": 1,
+      "frequency_pct": 0.7
+    },
+    {
+      "topic": "Binary Search",
+      "count": 1,
+      "frequency_pct": 0.7
+    },
+    {
+      "topic": "Math, Number Theory",
+      "count": 1,
+      "frequency_pct": 0.7
+    }
+  ],
+  "3. Six Months": [
+    {
+      "topic": "Arrays & Strings",
+      "count": 117,
+      "frequency_pct": 72.7
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 8,
+      "frequency_pct": 5.0
+    },
+    {
+      "topic": "Dsa/Coding",
+      "count": 7,
+      "frequency_pct": 4.3
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 6,
+      "frequency_pct": 3.7
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 5,
+      "frequency_pct": 3.1
+    },
+    {
+      "topic": "Recursion & Backtracking",
+      "count": 2,
+      "frequency_pct": 1.2
+    },
+    {
+      "topic": "Linked Lists",
+      "count": 2,
+      "frequency_pct": 1.2
+    },
+    {
+      "topic": "Hash Tables & Maps",
+      "count": 2,
+      "frequency_pct": 1.2
+    },
+    {
+      "topic": "Stacks & Queues",
+      "count": 2,
+      "frequency_pct": 1.2
+    },
+    {
+      "topic": "Math",
+      "count": 1,
+      "frequency_pct": 0.6
+    }
+  ],
+  "2. Three Months": [
+    {
+      "topic": "Arrays & Strings",
+      "count": 64,
+      "frequency_pct": 87.7
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 3,
+      "frequency_pct": 4.1
+    },
+    {
+      "topic": "Hash Tables & Maps",
+      "count": 1,
+      "frequency_pct": 1.4
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 1,
+      "frequency_pct": 1.4
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 1,
+      "frequency_pct": 1.4
+    },
+    {
+      "topic": "Recursion & Backtracking",
+      "count": 1,
+      "frequency_pct": 1.4
+    },
+    {
+      "topic": "Dsa/Coding",
+      "count": 1,
+      "frequency_pct": 1.4
+    },
+    {
+      "topic": "Binary Search",
+      "count": 1,
+      "frequency_pct": 1.4
+    }
+  ],
+  "1. Thirty Days": [
+    {
+      "topic": "Arrays & Strings",
+      "count": 28,
+      "frequency_pct": 87.5
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 2,
+      "frequency_pct": 6.2
+    },
+    {
+      "topic": "Trees & Graphs",
+      "count": 1,
+      "frequency_pct": 3.1
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 1,
+      "frequency_pct": 3.1
+    }
+  ],
+  "All": [
+    {
+      "topic": "Dsa/Coding",
+      "count": 87,
+      "frequency_pct": 100.0
+    }
+  ],
+  "General Product": [
+    {
+      "topic": "Trees & Graphs",
+      "count": 300,
+      "frequency_pct": 3.6
+    },
+    {
+      "topic": "ReactJS & Frontend",
+      "count": 254,
+      "frequency_pct": 3.0
+    },
+    {
+      "topic": "JavaScript",
+      "count": 236,
+      "frequency_pct": 2.8
+    },
+    {
+      "topic": "Machine Learning & AI",
+      "count": 228,
+      "frequency_pct": 2.7
+    },
+    {
+      "topic": "Operating Systems",
+      "count": 216,
+      "frequency_pct": 2.6
+    },
+    {
+      "topic": "Additional Learning",
+      "count": 192,
+      "frequency_pct": 2.3
+    },
+    {
+      "topic": "Even More Knowledge",
+      "count": 156,
+      "frequency_pct": 1.8
+    },
+    {
+      "topic": "Miscellaneous",
+      "count": 108,
+      "frequency_pct": 1.3
+    },
+    {
+      "topic": "অতিরিক্ত শিক্ষা",
+      "count": 90,
+      "frequency_pct": 1.1
+    },
+    {
+      "topic": "Дополнительная Литература",
+      "count": 88,
+      "frequency_pct": 1.0
+    }
+  ],
+  "TCS": [
+    {
+      "topic": "Aptitude & Reasoning",
+      "count": 10,
+      "frequency_pct": 25.0
+    },
+    {
+      "topic": "C Programming",
+      "count": 10,
+      "frequency_pct": 25.0
+    },
+    {
+      "topic": "Java",
+      "count": 10,
+      "frequency_pct": 25.0
+    },
+    {
+      "topic": "SQL & Databases",
+      "count": 10,
+      "frequency_pct": 25.0
+    }
+  ]
+}

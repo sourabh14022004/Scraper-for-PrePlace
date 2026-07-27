@@ -1,0 +1,7513 @@
+[
+  {
+    "company_name": "Faang & Cp-Heavy Startups",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 500,
+    "difficulty_distribution": {
+      "easy_pct": 23.0,
+      "medium_pct": 30.2,
+      "hard_pct": 46.8
+    },
+    "top_topics": [
+      {
+        "topic": "Dynamic Programming",
+        "count": 130,
+        "frequency_pct": 26.0
+      },
+      {
+        "topic": "Greedy Algorithms",
+        "count": 84,
+        "frequency_pct": 16.8
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 48,
+        "frequency_pct": 9.6
+      },
+      {
+        "topic": "Arrays & Strings",
+        "count": 40,
+        "frequency_pct": 8.0
+      },
+      {
+        "topic": "Binary Search",
+        "count": 35,
+        "frequency_pct": 7.0
+      },
+      {
+        "topic": "Searching & Sorting",
+        "count": 34,
+        "frequency_pct": 6.8
+      },
+      {
+        "topic": "Constructive Algorithms",
+        "count": 13,
+        "frequency_pct": 2.6
+      },
+      {
+        "topic": "Math",
+        "count": 8,
+        "frequency_pct": 1.6
+      },
+      {
+        "topic": "Hash Tables & Maps",
+        "count": 5,
+        "frequency_pct": 1.0
+      },
+      {
+        "topic": "Implementation, Math",
+        "count": 5,
+        "frequency_pct": 1.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Adobe",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 240,
+    "difficulty_distribution": {
+      "easy_pct": 36.2,
+      "medium_pct": 46.2,
+      "hard_pct": 17.5
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 235,
+        "frequency_pct": 97.9
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 5,
+        "frequency_pct": 2.1
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Amazon",
+    "company_type": "FAANG",
+    "total_questions_in_db": 538,
+    "difficulty_distribution": {
+      "easy_pct": 26.0,
+      "medium_pct": 57.2,
+      "hard_pct": 16.7
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 532,
+        "frequency_pct": 98.9
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 6,
+        "frequency_pct": 1.1
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Google",
+    "company_type": "FAANG",
+    "total_questions_in_db": 219,
+    "difficulty_distribution": {
+      "easy_pct": 19.6,
+      "medium_pct": 50.2,
+      "hard_pct": 30.1
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 209,
+        "frequency_pct": 95.4
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 10,
+        "frequency_pct": 4.6
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Flipkart",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 7,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 85.7,
+      "hard_pct": 14.3
+    },
+    "top_topics": [
+      {
+        "topic": "System Design (HLD)",
+        "count": 4,
+        "frequency_pct": 57.1
+      },
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 42.9
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Goldman Sachs",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 8,
+    "difficulty_distribution": {
+      "easy_pct": 12.5,
+      "medium_pct": 75.0,
+      "hard_pct": 12.5
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 6,
+        "frequency_pct": 75.0
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 2,
+        "frequency_pct": 25.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "company_type": "FAANG",
+    "total_questions_in_db": 37,
+    "difficulty_distribution": {
+      "easy_pct": 21.6,
+      "medium_pct": 59.5,
+      "hard_pct": 18.9
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 30,
+        "frequency_pct": 81.1
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 7,
+        "frequency_pct": 18.9
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Oracle",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 7,
+    "difficulty_distribution": {
+      "easy_pct": 28.6,
+      "medium_pct": 71.4,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 57.1
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 3,
+        "frequency_pct": 42.9
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Paytm",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "System Design (HLD)",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Samsung",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "System Design (HLD)",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Uber",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 11,
+    "difficulty_distribution": {
+      "easy_pct": 18.2,
+      "medium_pct": 81.8,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 9,
+        "frequency_pct": 81.8
+      },
+      {
+        "topic": "System Design (HLD)",
+        "count": 2,
+        "frequency_pct": 18.2
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Accolite Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Aetion Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Affinity Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Affirm 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Affirm 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 4,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 75.0,
+      "hard_pct": 25.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Airbnb 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 17,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 58.8,
+      "hard_pct": 41.2
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 17,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Airbnb 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 10,
+    "difficulty_distribution": {
+      "easy_pct": 20.0,
+      "medium_pct": 50.0,
+      "hard_pct": 30.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 10,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Airbnb Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 10,
+    "difficulty_distribution": {
+      "easy_pct": 30.0,
+      "medium_pct": 50.0,
+      "hard_pct": 20.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 10,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Airtel Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Akamai Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Akuna-Capital 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 6,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 83.3,
+      "hard_pct": 16.7
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 6,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Akuna-Capital 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 0.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Akuna-Capital Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 7,
+    "difficulty_distribution": {
+      "easy_pct": 14.3,
+      "medium_pct": 57.1,
+      "hard_pct": 28.6
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 7,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Alibaba 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 5,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 80.0,
+      "hard_pct": 20.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 5,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Alibaba Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "American-Express Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 33.3,
+      "hard_pct": 66.7
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Apple",
+    "company_type": "FAANG",
+    "total_questions_in_db": 28,
+    "difficulty_distribution": {
+      "easy_pct": 42.9,
+      "medium_pct": 28.6,
+      "hard_pct": 28.6
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 28,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Atlassian",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 4,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 25.0,
+      "hard_pct": 25.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Audible 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Audible Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Baidu Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bloomberg 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 19,
+    "difficulty_distribution": {
+      "easy_pct": 15.8,
+      "medium_pct": 73.7,
+      "hard_pct": 10.5
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 19,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bloomberg 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 8,
+    "difficulty_distribution": {
+      "easy_pct": 12.5,
+      "medium_pct": 75.0,
+      "hard_pct": 12.5
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 8,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bloomberg Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 0.0,
+      "hard_pct": 66.7
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bloomreach Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Booking Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Box 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bytedancetoutiao Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bytedance 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 4,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Bytedance 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "C3-Iot Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 50.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "C3Ai Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Capital-One Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Cisco 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Cisco 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Citadel 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Citadel Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Citrix 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 0.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Citrix Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Cloudera Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Clutter Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Codenation Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Cohesity 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Coupang 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Coursera 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Coursera Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 66.7,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Cruise-Automation Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Databricks 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Databricks 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Dataminr Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "De-Shaw Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Deliveryhero Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Didi 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 33.3,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Doordash 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 33.3,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Drawbridge Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Dropbox 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Dropbox 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Dropbox Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Ebay 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 66.7,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Ebay Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 0.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Epic-Systems 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Expedia Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 5,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 5,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "F5-Networks Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Meta / Facebook",
+    "company_type": "FAANG",
+    "total_questions_in_db": 82,
+    "difficulty_distribution": {
+      "easy_pct": 28.0,
+      "medium_pct": 50.0,
+      "hard_pct": 22.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 82,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Fidessa Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Forusall Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Garena Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Gilt-Groupe Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Godaddy 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Grab 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Grab Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Gsn-Games Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 4,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 25.0,
+      "hard_pct": 25.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Helix Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Honey Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Hotstar Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Hrt Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Hulu Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "IBM",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Iit-Bombay Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Indeed 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Indeed Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Infosys",
+    "company_type": "Service Company",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Inmobi Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Ixl 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Jane-Street Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Kakao Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Linkedin 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Linkedin 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Linkedin Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 6,
+    "difficulty_distribution": {
+      "easy_pct": 16.7,
+      "medium_pct": 66.7,
+      "hard_pct": 16.7
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 6,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Liveramp Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Machine-Zone Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Mathworks 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 50.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Mathworks Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Medianet Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Microstrategy Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Morgan-Stanley Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "National-Instruments Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Netease Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Netsuite Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Nutanix 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Palantir Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Paypal 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Pinterest Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Pocket-Gems Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Point72 Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 5,
+    "difficulty_distribution": {
+      "easy_pct": 60.0,
+      "medium_pct": 40.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 5,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Ponyai 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Poshmark Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Qualcomm Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Quip Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Quora 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Quora 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Quora Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 33.3,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Riot-Games Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Robinhood Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Roblox Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 66.7,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Salesforce",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Samsung Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 33.3,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Sapient Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Sap 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Sap Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Snapchat Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 50.0,
+      "hard_pct": 50.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Square 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Square Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Sumologic 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Tencent Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Tesla 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Traveloka Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Triplebyte 2Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Turvo Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Twilio Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Twitch Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 33.3,
+      "medium_pct": 66.7,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Twitter Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 6,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 6,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Two-Sigma Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 50.0,
+      "medium_pct": 50.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "United-Health-Group Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Valve Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Virtu 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 4,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 4,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Visa 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Visa Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Walmart",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Wayfair 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Wayfair Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 66.7,
+      "hard_pct": 33.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Wish Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 2,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 2,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Works-Applications Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 0.0,
+      "hard_pct": 100.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Yahoo Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Yandex Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Yelp 1Year",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Yelp Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 3,
+    "difficulty_distribution": {
+      "easy_pct": 66.7,
+      "medium_pct": 33.3,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 3,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "Zscaler Alltime",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "4. More Than Six Months",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 1457,
+    "difficulty_distribution": {
+      "easy_pct": 23.7,
+      "medium_pct": 50.9,
+      "hard_pct": 25.4
+    },
+    "top_topics": [
+      {
+        "topic": "Arrays & Strings",
+        "count": 1128,
+        "frequency_pct": 77.4
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 80,
+        "frequency_pct": 5.5
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 55,
+        "frequency_pct": 3.8
+      },
+      {
+        "topic": "Dynamic Programming",
+        "count": 41,
+        "frequency_pct": 2.8
+      },
+      {
+        "topic": "Dsa/Coding",
+        "count": 30,
+        "frequency_pct": 2.1
+      },
+      {
+        "topic": "Hash Tables & Maps",
+        "count": 25,
+        "frequency_pct": 1.7
+      },
+      {
+        "topic": "Math",
+        "count": 22,
+        "frequency_pct": 1.5
+      },
+      {
+        "topic": "Greedy Algorithms",
+        "count": 9,
+        "frequency_pct": 0.6
+      },
+      {
+        "topic": "Math, Simulation",
+        "count": 9,
+        "frequency_pct": 0.6
+      },
+      {
+        "topic": "Math, Enumeration",
+        "count": 8,
+        "frequency_pct": 0.5
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "5. All",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 153,
+    "difficulty_distribution": {
+      "easy_pct": 22.2,
+      "medium_pct": 56.9,
+      "hard_pct": 20.9
+    },
+    "top_topics": [
+      {
+        "topic": "Arrays & Strings",
+        "count": 126,
+        "frequency_pct": 82.4
+      },
+      {
+        "topic": "Dsa/Coding",
+        "count": 7,
+        "frequency_pct": 4.6
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 5,
+        "frequency_pct": 3.3
+      },
+      {
+        "topic": "Dynamic Programming",
+        "count": 3,
+        "frequency_pct": 2.0
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 3,
+        "frequency_pct": 2.0
+      },
+      {
+        "topic": "Greedy Algorithms",
+        "count": 2,
+        "frequency_pct": 1.3
+      },
+      {
+        "topic": "Concurrency",
+        "count": 2,
+        "frequency_pct": 1.3
+      },
+      {
+        "topic": "Math",
+        "count": 1,
+        "frequency_pct": 0.7
+      },
+      {
+        "topic": "Binary Search",
+        "count": 1,
+        "frequency_pct": 0.7
+      },
+      {
+        "topic": "Math, Number Theory",
+        "count": 1,
+        "frequency_pct": 0.7
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "3. Six Months",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 161,
+    "difficulty_distribution": {
+      "easy_pct": 26.7,
+      "medium_pct": 52.2,
+      "hard_pct": 21.1
+    },
+    "top_topics": [
+      {
+        "topic": "Arrays & Strings",
+        "count": 117,
+        "frequency_pct": 72.7
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 8,
+        "frequency_pct": 5.0
+      },
+      {
+        "topic": "Dsa/Coding",
+        "count": 7,
+        "frequency_pct": 4.3
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 6,
+        "frequency_pct": 3.7
+      },
+      {
+        "topic": "Dynamic Programming",
+        "count": 5,
+        "frequency_pct": 3.1
+      },
+      {
+        "topic": "Recursion & Backtracking",
+        "count": 2,
+        "frequency_pct": 1.2
+      },
+      {
+        "topic": "Linked Lists",
+        "count": 2,
+        "frequency_pct": 1.2
+      },
+      {
+        "topic": "Hash Tables & Maps",
+        "count": 2,
+        "frequency_pct": 1.2
+      },
+      {
+        "topic": "Stacks & Queues",
+        "count": 2,
+        "frequency_pct": 1.2
+      },
+      {
+        "topic": "Math",
+        "count": 1,
+        "frequency_pct": 0.6
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "2. Three Months",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 73,
+    "difficulty_distribution": {
+      "easy_pct": 23.3,
+      "medium_pct": 58.9,
+      "hard_pct": 17.8
+    },
+    "top_topics": [
+      {
+        "topic": "Arrays & Strings",
+        "count": 64,
+        "frequency_pct": 87.7
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 3,
+        "frequency_pct": 4.1
+      },
+      {
+        "topic": "Hash Tables & Maps",
+        "count": 1,
+        "frequency_pct": 1.4
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 1,
+        "frequency_pct": 1.4
+      },
+      {
+        "topic": "Dynamic Programming",
+        "count": 1,
+        "frequency_pct": 1.4
+      },
+      {
+        "topic": "Recursion & Backtracking",
+        "count": 1,
+        "frequency_pct": 1.4
+      },
+      {
+        "topic": "Dsa/Coding",
+        "count": 1,
+        "frequency_pct": 1.4
+      },
+      {
+        "topic": "Binary Search",
+        "count": 1,
+        "frequency_pct": 1.4
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "1. Thirty Days",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 32,
+    "difficulty_distribution": {
+      "easy_pct": 28.1,
+      "medium_pct": 56.2,
+      "hard_pct": 15.6
+    },
+    "top_topics": [
+      {
+        "topic": "Arrays & Strings",
+        "count": 28,
+        "frequency_pct": 87.5
+      },
+      {
+        "topic": "Dynamic Programming",
+        "count": 2,
+        "frequency_pct": 6.2
+      },
+      {
+        "topic": "Trees & Graphs",
+        "count": 1,
+        "frequency_pct": 3.1
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 1,
+        "frequency_pct": 3.1
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "All",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 87,
+    "difficulty_distribution": {
+      "easy_pct": 25.3,
+      "medium_pct": 49.4,
+      "hard_pct": 25.3
+    },
+    "top_topics": [
+      {
+        "topic": "Dsa/Coding",
+        "count": 87,
+        "frequency_pct": 100.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "General Product",
+    "company_type": "Indian Product / Startup",
+    "total_questions_in_db": 8440,
+    "difficulty_distribution": {
+      "easy_pct": 0.0,
+      "medium_pct": 100.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Trees & Graphs",
+        "count": 300,
+        "frequency_pct": 3.6
+      },
+      {
+        "topic": "ReactJS & Frontend",
+        "count": 254,
+        "frequency_pct": 3.0
+      },
+      {
+        "topic": "JavaScript",
+        "count": 236,
+        "frequency_pct": 2.8
+      },
+      {
+        "topic": "Machine Learning & AI",
+        "count": 228,
+        "frequency_pct": 2.7
+      },
+      {
+        "topic": "Operating Systems",
+        "count": 216,
+        "frequency_pct": 2.6
+      },
+      {
+        "topic": "Additional Learning",
+        "count": 192,
+        "frequency_pct": 2.3
+      },
+      {
+        "topic": "Even More Knowledge",
+        "count": 156,
+        "frequency_pct": 1.8
+      },
+      {
+        "topic": "Miscellaneous",
+        "count": 108,
+        "frequency_pct": 1.3
+      },
+      {
+        "topic": "অতিরিক্ত শিক্ষা",
+        "count": 90,
+        "frequency_pct": 1.1
+      },
+      {
+        "topic": "Дополнительная Литература",
+        "count": 88,
+        "frequency_pct": 1.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  },
+  {
+    "company_name": "TCS",
+    "company_type": "Service Company",
+    "total_questions_in_db": 40,
+    "difficulty_distribution": {
+      "easy_pct": 100.0,
+      "medium_pct": 0.0,
+      "hard_pct": 0.0
+    },
+    "top_topics": [
+      {
+        "topic": "Aptitude & Reasoning",
+        "count": 10,
+        "frequency_pct": 25.0
+      },
+      {
+        "topic": "C Programming",
+        "count": 10,
+        "frequency_pct": 25.0
+      },
+      {
+        "topic": "Java",
+        "count": 10,
+        "frequency_pct": 25.0
+      },
+      {
+        "topic": "SQL & Databases",
+        "count": 10,
+        "frequency_pct": 25.0
+      }
+    ],
+    "round_structure": [
+      {
+        "round_number": 1,
+        "round_type": "Online Assessment (OA)",
+        "duration_min": 90,
+        "description": "2 Medium DSA / Aptitude Questions"
+      },
+      {
+        "round_number": 2,
+        "round_type": "Technical DSA Round",
+        "duration_min": 60,
+        "description": "Data Structures & Problem Solving"
+      },
+      {
+        "round_number": 3,
+        "round_type": "System Design / LLD Round",
+        "duration_min": 45,
+        "description": "OOP Design & Architecture"
+      },
+      {
+        "round_number": 4,
+        "round_type": "HR & Behavioral Round",
+        "duration_min": 30,
+        "description": "STAR Method & Cultural Fit"
+      }
+    ]
+  }
+]
