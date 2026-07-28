@@ -9,6 +9,7 @@ from scrapers.indiabix_scraper import scrape_indiabix
 from scrapers.prepinsta_scraper import scrape_prepinsta
 from scrapers.api_scrapers import scrape_codeforces_api, scrape_reddit_json
 from pipeline.etl_transform import run_etl_pipeline
+from pipeline.schema_formatter import format_data_for_schema
 
 def main():
     parser = argparse.ArgumentParser(description="PlacePrep Data Scraping & ETL Master CLI")
@@ -17,7 +18,8 @@ def main():
     parser.add_argument("--scrape-static", action="store_true", help="Run static web scrapers (GFG, IndiaBix, PrepInsta)")
     parser.add_argument("--scrape-api", action="store_true", help="Run API scrapers (Codeforces, Reddit)")
     parser.add_argument("--run-etl", action="store_true", help="Run ETL pipeline on raw data")
-    parser.add_argument("--all", action="store_true", help="Run full pipeline from download to ETL")
+    parser.add_argument("--format-schema", action="store_true", help="Format cleaned data to MongoDB schema.md")
+    parser.add_argument("--all", action="store_true", help="Run full pipeline from download to MongoDB schema formatting")
     
     args = parser.parse_args()
     
@@ -52,6 +54,10 @@ def main():
     if args.all or args.run_etl:
         print("\n--- STEP 5: Running ETL Transformation & Dataset Generation ---")
         run_etl_pipeline(raw_dir="data/raw", cleaned_dir="data/cleaned")
+        
+    if args.all or args.run_etl or args.format_schema:
+        print("\n--- STEP 6: Formatting Data to MongoDB Schema (schema.md) ---")
+        format_data_for_schema(cleaned_dir="data/cleaned", output_dir="data/mongodb_formatted")
         
     print("\n=========================================================")
     print("      All Scraping & ETL Tasks Completed Successfully!    ")

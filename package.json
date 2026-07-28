@@ -1,0 +1,17 @@
+{
+  "name": "placeprep-api-server",
+  "version": "1.0.0",
+  "description": "PlacePrep Express API Server & MongoDB Atlas Seeder",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seed_mongodb.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongodb": "^6.13.0"
+  }
+}

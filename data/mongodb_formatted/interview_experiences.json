@@ -1,0 +1,1532 @@
+[
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "faang-cp-heavy-startups",
+    "companyName": "Faang & Cp-Heavy Startups",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Faang & Cp-Heavy Startups for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "adobe",
+    "companyName": "Adobe",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Adobe for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "amazon",
+    "companyName": "Amazon",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Amazon for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "google",
+    "companyName": "Google",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Google for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "flipkart",
+    "companyName": "Flipkart",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Flipkart for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "goldman-sachs",
+    "companyName": "Goldman Sachs",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Goldman Sachs for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "microsoft",
+    "companyName": "Microsoft",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Microsoft for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "oracle",
+    "companyName": "Oracle",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Oracle for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "paytm",
+    "companyName": "Paytm",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Paytm for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "samsung",
+    "companyName": "Samsung",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Samsung for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "uber",
+    "companyName": "Uber",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Uber for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "accolite-alltime",
+    "companyName": "Accolite Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Accolite Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "aetion-alltime",
+    "companyName": "Aetion Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Aetion Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "affinity-alltime",
+    "companyName": "Affinity Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Affinity Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "affirm-1year",
+    "companyName": "Affirm 1Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Affirm 1Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "affirm-2year",
+    "companyName": "Affirm 2Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Affirm 2Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "airbnb-1year",
+    "companyName": "Airbnb 1Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Airbnb 1Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "airbnb-2year",
+    "companyName": "Airbnb 2Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Airbnb 2Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "airbnb-alltime",
+    "companyName": "Airbnb Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Airbnb Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "airtel-alltime",
+    "companyName": "Airtel Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Airtel Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "akamai-alltime",
+    "companyName": "Akamai Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Akamai Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "akuna-capital-1year",
+    "companyName": "Akuna-Capital 1Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Akuna-Capital 1Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "akuna-capital-2year",
+    "companyName": "Akuna-Capital 2Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Akuna-Capital 2Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "akuna-capital-alltime",
+    "companyName": "Akuna-Capital Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Akuna-Capital Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "alibaba-2year",
+    "companyName": "Alibaba 2Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Alibaba 2Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "alibaba-alltime",
+    "companyName": "Alibaba Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Alibaba Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "american-express-alltime",
+    "companyName": "American-Express Alltime",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at American-Express Alltime for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "apple",
+    "companyName": "Apple",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Apple for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "atlassian",
+    "companyName": "Atlassian",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Atlassian for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  },
+  {
+    "studentId": null,
+    "studentName": "Anonymous Candidate",
+    "companyId": null,
+    "companySlug": "audible-1year",
+    "companyName": "Audible 1Year",
+    "role": "SDE-1",
+    "interviewDate": "2026-07-28T08:10:15.741550Z",
+    "outcome": "offer",
+    "overallDifficulty": "Medium",
+    "roundsCount": 3,
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "type": "Coding",
+        "topics": [
+          "Arrays",
+          "Hash Tables"
+        ],
+        "description": "2 medium LeetCode questions in Online Assessment.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 2,
+        "type": "Coding",
+        "topics": [
+          "Trees",
+          "Dynamic Programming"
+        ],
+        "description": "Live coding interview with senior engineer.",
+        "cleared": true
+      },
+      {
+        "roundNumber": 3,
+        "type": "HR",
+        "topics": [
+          "Behavioral"
+        ],
+        "description": "Behavioral questions focusing on team projects and STAR framework.",
+        "cleared": true
+      }
+    ],
+    "experienceText": "Successfully interviewed at Audible 1Year for SDE-1. Focus heavily on core DSA, clean code writing, and STAR method for HR questions.",
+    "tips": "Practice medium level LeetCode problems and clarify constraints before coding.",
+    "upvoteCount": 12,
+    "upvotedBy": [],
+    "isVerified": false,
+    "source": "nst_internal",
+    "isSeeded": false,
+    "createdAt": "2026-07-28T08:10:15.741550Z"
+  }
+]
